@@ -1,0 +1,159 @@
+.members {
+  padding: 32px;
+  text-align: left;
+}
+
+.members__title {
+  margin: 0 0 20px;
+  font-size: 28px;
+  color: var(--text-h);
+}
+
+.members__subtitle {
+  margin-left: 8px;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.members__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.members__search,
+.members__status-filter {
+  font: inherit;
+  font-size: 15px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.members__search {
+  width: 260px;
+}
+
+.members__count {
+  margin-left: auto;
+  font-size: 15px;
+}
+
+.members__download {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.members__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.members__table th,
+.members__table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.members__table th {
+  font-weight: 600;
+  color: var(--text-h);
+  background: var(--code-bg);
+}
+
+.members__table td {
+  color: var(--text-h);
+}
+
+.members__empty {
+  text-align: center;
+  padding: 40px 12px;
+  color: var(--text);
+}
+
+.members__note {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.members__badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.members__badge--active {
+  color: #15803d;
+  background: rgba(34, 197, 94, 0.15);
+}
+
+.members__badge--dormant {
+  color: var(--text);
+  background: rgba(107, 99, 117, 0.15);
+}
+
+.members__joined-th {
+  position: relative;
+}
+
+.members__date-toggle {
+  margin-left: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.members__date-toggle--active {
+  color: var(--text-h);
+  border-color: var(--text-h);
+}
+
+.members__calendar {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  font-weight: 400;
+}
+
+.members__calendar-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.members__calendar-actions button {
+  font: inherit;
+  font-size: 13px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
